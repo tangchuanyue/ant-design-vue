@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Form Form Basic renders correctly 1`] = `
+<form class="ant-form ant-form-horizontal">
+  <div class="ant-form-item">
+    <div class="ant-row ant-form-item-row">
+      <div class="ant-col ant-form-item-label"><label class="" title="test">test</label></div>
+      <div class="ant-col ant-form-item-control">
+        <div class="ant-form-item-control-input">
+          <div class="ant-form-item-control-input-content"><input></div>
+        </div>
+        <!---->
+        <!---->
+      </div>
+    </div>
+    <!---->
+  </div>
+</form>
+`;
